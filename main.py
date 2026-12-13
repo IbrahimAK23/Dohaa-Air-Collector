@@ -27,4 +27,4 @@ if __name__ == "__main__":
               logging.error(f"Time out {city}")
             except KeyError:
               logging.error(f"wrong data {city}")   
-        time.sleep(10)
+        time.sleep(3600)
